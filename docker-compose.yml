@@ -2,7 +2,7 @@ version: '2.2'
 
 services:
   mysql:
-    image: mysql:8
+    image: mysql:26
     container_name: mysql
     environment:
       MYSQL_ROOT_PASSWORD:
